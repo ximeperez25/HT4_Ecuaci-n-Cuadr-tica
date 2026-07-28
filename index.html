@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecuación Cuadrática</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Ecuación Cuadrática</h1>
+        <h2>Resolviendo problemas con la Fórmula General</h2>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#formula">Fórmula</a></li>
+            <li><a href="#discriminante">Discriminante</a></li>
+            <li><a href="#ejemplo">Ejemplo</a></li>
+            <li><a href="#calculadora">Calculadora</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="inicio">
+            <article>
+                <h3>¿Qué es una ecuación cuadrática?</h3>
+                <p>Una ecuación cuadrática es una ecuación de <strong>segundo grado</strong>, es decir, la incógnita "x" está elevada al cuadrado. Su forma general es la siguiente:</p>
+                <p class="formula">a x<sup>2</sup> + b x + c = 0</p>
+                <p>Donde <strong>a</strong> no puede ser igual a 0.</p>
+            </article>
+        </section>
+
+        <section id="formula">
+            <h3>La Fórmula General</h3>
+            <article>
+                <p>Para encontrar los valores de "x" se utiliza esta fórmula:</p>
+                <p class="formula">x = ( -b &plusmn; &radic;(b<sup>2</sup> - 4ac) ) / 2a</p>
+                <ul>
+                    <li><strong>a:</strong> es el número que acompaña a x²</li>
+                    <li><strong>b:</strong> es el número que acompaña a x</li>
+                    <li><strong>c:</strong> es el número que está solo (sin x)</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="discriminante">
+            <h3>El Discriminante</h3>
+            <article>
+                <p>El discriminante es la parte de adentro de la raíz. Nos ayuda a saber cuántas soluciones tiene la ecuación.</p>
+                <p class="formula">D = b<sup>2</sup> - 4ac</p>
+                <table>
+                    <tr>
+                        <th>Valor de D</th>
+                        <th>Resultado</th>
+                    </tr>
+                    <tr>
+                        <td>D &gt; 0</td>
+                        <td>Dos soluciones reales diferentes</td>
+                    </tr>
+                    <tr>
+                        <td>D = 0</td>
+                        <td>Una sola solución real</td>
+                    </tr>
+                    <tr>
+                        <td>D &lt; 0</td>
+                        <td>Dos soluciones complejas</td>
+                    </tr>
+                </table>
+            </article>
+        </section>
+
+        <section id="ejemplo">
+            <h3>Ejemplo Resuelto</h3>
+            <article>
+                <p>Vamos a resolver la ecuación:</p>
+                <p class="formula">x<sup>2</sup> - 5x + 6 = 0</p>
+                <p><strong>Paso 1:</strong> a = 1, b = -5, c = 6</p>
+                <p><strong>Paso 2:</strong> D = (-5)² - 4(1)(6) = 25 - 24 = 1</p>
+                <p><strong>Paso 3:</strong> Como D es mayor que 0, hay dos soluciones reales.</p>
+                <p><strong>Resultado:</strong> x1 = 3, x2 = 2</p>
+            </article>
+        </section>
+
+        <section id="calculadora">
+            <h3>Calculadora de Ecuación Cuadrática</h3>
+            <article>
+                <p>Ingresa los valores de a, b y c de la ecuación ax² + bx + c = 0</p>
+
+                <form id="formulario">
+                    <label for="valorA">Valor de a:</label>
+                    <input type="text" id="valorA">
+
+                    <label for="valorB">Valor de b:</label>
+                    <input type="text" id="valorB">
+
+                    <label for="valorC">Valor de c:</label>
+                    <input type="text" id="valorC">
+
+                    <button type="submit">Calcular Raíces</button>
+                </form>
+
+                <p id="mensajeError"></p>
+                <p id="resultado"></p>
+            </article>
+        </section>
+    </main>
+    <footer>
+        <p><strong>Ximena Pérez</strong></p>
+        <p>Cuarto Bachillerato en Computación</p>
+        <p>Hoja de Trabajo No. 4 - Ecuación Cuadrática</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
